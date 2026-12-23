@@ -26,8 +26,13 @@ Romome is an individual Roblox developer toolkit script by aopaladay.
 - **Intended runtime:** Potassium
 
 ## Development Status
-Copy an Paste into your loader
+Copy and paste into your loader:
+
+```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/aopaladay/Romome/main/Romome.lua"))()
+```
+
+[Raw script](https://raw.githubusercontent.com/aopaladay/Romome/main/Romome.lua)
 
 **Version: 1.0.0 DEV**
 
