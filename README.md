@@ -2,18 +2,18 @@
 
 **Build. Explore. Innovate.**
 
-Romome is an individual Roblox developer toolkit script by aopaladay.
+Romome is an individual Roblox developer toolkit script by aopaladay. It provides an eight-tab developer interface.
 
 ## Features
 
-- 📊 Live performance monitoring
-- 🚗 Vehicle telemetry and route recording
+- Dashboard with FPS, frame time, network latency and character information
+- Vehicle telemetry, speed, acceleration and heading; route recording, visualization and CSV export
 - 🌐 World inspection
 - 📋 Console diagnostics
 - 📐 Waypoints and measurement tools
 - 🛠️ Development utilities
 - 🎓 Beginner Mode and Expert Mode
-- 🎨 Custom themes, colors and keybinds
+- Customizable themes and interface settings
 - 🐛 Local bug reporting
 - 📖 Built-in guides
 
@@ -22,6 +22,7 @@ Romome is an individual Roblox developer toolkit script by aopaladay.
 - **F4:** Hide or show Romome.
 - **F6:** Open the Console.
 - **Default mode:** Beginner
+- **Default theme:** Iris
 - **Default speed unit:** MPH
 - **Intended runtime:** Potassium
 
@@ -36,19 +37,18 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/aopaladay/Romome/main
 
 **Version: 1.0.0 DEV**
 
-Romome is under active development. New features are undergoing validation, and compatibility may vary.
+The obfuscated build has successfully launched in Potassium. Full functional validation is ongoing; compatibility may vary.
 
 ## Planned
 
 - Romome Intelligence
-- Automatic Discord bug reporting
-- Optional anonymous analytics
+- Automated reporting and analytics
 - Additional developer utilities
 - Expanded documentation
 
 ## Privacy
 
-In the current build, bug reports are generated locally for manual sharing. Romome does not transmit bug reports or analytics to Discord. Automated reporting and analytics are planned, not implemented.
+In the current build, there is no automated analytics transmission or connected Discord reporting. Bug reports are generated locally for manual sharing. Automated reporting and analytics are planned, not implemented.
 
 Use Romome only in authorized environments.
 
