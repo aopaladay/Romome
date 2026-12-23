@@ -2,7 +2,7 @@
 
 **Build. Explore. Innovate.**
 
-Romome is a Roblox developer toolkit designed to make development, diagnostics and troubleshooting accessible to everyone.
+Romome is an individual Roblox developer toolkit script by aopaladay.
 
 ## Features
 
@@ -33,7 +33,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/aopaladay/Romome/main
 
 Romome is under active development. New features are undergoing validation, and compatibility may vary.
 
-## Coming Soon
+## Planned
 
 - Romome Intelligence
 - Automatic Discord bug reporting
@@ -43,7 +43,7 @@ Romome is under active development. New features are undergoing validation, and 
 
 ## Privacy
 
-Romome currently keeps diagnostic information local. Automatic reporting and analytics are not connected.
+In the current build, bug reports are generated locally for manual sharing. Romome does not transmit bug reports or analytics to Discord. Automated reporting and analytics are planned, not implemented.
 
 Use Romome only in authorized environments.
 
