@@ -26,6 +26,8 @@ Romome is a Roblox developer toolkit designed to make development, diagnostics a
 - **Intended runtime:** Potassium
 
 ## Development Status
+Copy an Paste into your loader
+loadstring(game:HttpGet("https://raw.githubusercontent.com/aopaladay/Romome/main/Romome.lua"))()
 
 **Version: 1.0.0 DEV**
 
